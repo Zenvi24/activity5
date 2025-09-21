@@ -24,7 +24,8 @@ def exportData():
 
     dbs_and_collections = {
         "location": ["locationDetectionLog"],
-        "promo": ["promoAvailments"]
+        "promo": ["promoAvailments"],
+        "marketing": ["rugeria_goDataPromo", "rugeria_yuppiesPromo"]
     }
 
     for db_name, collections in dbs_and_collections.items():
