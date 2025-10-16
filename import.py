@@ -26,7 +26,7 @@ def import_json_to_mongodb(json_dir, mongo_host="localhost", mongo_port=27017, d
         if filename.endswith(".json"):
             file_path = os.path.join(json_dir, filename)
             
-            db_name, coll_name = filename[:-5].split('_')
+            db_name, coll_name = filename[:-5].split('_', 1)
             collection = client[db_name][coll_name]
             
             print(f"Importing {file_path} into {db_name}.{coll_name} ...")
