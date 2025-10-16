@@ -50,7 +50,7 @@ if __name__ == "__main__":
     mongo_port = 27017
 
     # Fields you want as datetime
-    datetime_fields = ["transactionDate"]
+    datetime_fields = ["timestamp", "availmentDate", "expiryDate"]
 
     # Matches "2021-12-28T00:00:00"
     dt_format = "%Y-%m-%dT%H:%M:%S"
